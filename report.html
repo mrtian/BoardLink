@@ -32,14 +32,14 @@ function render(){
  el('nav').innerHTML=cables.map((x,i)=>'<button data-index="'+i+'" class="'+(idx===i?'active':'')+'">'+esc(x.id+'　'+x.a+' → '+x.b)+'</button>').join('')+'<span id="diff">'+(report.changes?'原始版本差异　'+report.changes.length+' 条路径':'整机　'+all.length+' 条路径')+'</span>'
  el('changes').textContent=(report.changes||[]).map(d=>d.cable+' #'+d.pin+'  '+(d.before?.b?.net||'—')+' → '+(d.after?.b?.net||'—')).join('　 /　 ')
  el('tools').innerHTML='<b>'+esc(c.id)+'　'+(c.kind==='ffc'?'FFC / FPC':'点对点线束')+'　·　'+rows.length+' 芯</b>'+['raw',...Object.keys(options[c.id])].map(k=>'<button data-mode="'+k+'" class="'+(mode===k?'active':'')+'">'+types[k]+'</button>').join('')
- const y=n=>46+(n-1)*42,H=y(rows.length)+32
+ const y=n=>46+(n-1)*42,H=y(rows.length)+53
  let svg='<svg viewBox="0 0 780 '+H+'" xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-size="15" font-weight="600">'
  for(let [x,name] of [[16,c.a],[582,c.b]])svg+='<rect x="'+x+'" y="12" rx="12" width="182" height="'+(H-24)+'" fill="#163744"/><text x="'+(x+91)+'" y="37" fill="#9ae5d6" text-anchor="middle">'+esc(name)+'</text>'
  for(const r of rows){
   const n=r.a.pin,m=r.b?.pin,t=y(n)+17,u=y(m||n)+17,col=colors[r.state]
   svg+='<g data-pin="'+n+'"><path d="M198 '+t+' C345 '+t+' 435 '+u+' 582 '+u+'" fill="none" stroke="'+col+'" stroke-width="'+(n===pin?6:3)+'" '+(!m?'stroke-dasharray="6 8"':'')+' opacity="'+(n===pin?1:.72)+'"/>'
   for(let [x,p,k,offset] of [[198,r.a,n,t],[582,r.b,m,u]]){
-   if(!p)continue
+   if(!p){svg+='<text x="603" y="'+(offset+5)+'" fill="#ffda9b">? &nbsp; 未映射</text>';continue}
    svg+='<circle cx="'+x+'" cy="'+offset+'" r="8" stroke="white" stroke-width="2" fill="'+col+'"/><text x="'+(x===198?38:603)+'" y="'+(offset+5)+'" fill="white">'+esc(String(k).padStart(2,'0')+'  '+p.net.slice(0,12))+'</text>'
   }
   svg+='</g>'
