@@ -1,0 +1,9 @@
+Main.epcb2 {'error': 0, 'warning': 0, 'info': 0, 'byCode': {}}
+CamA.epcb2 {'error': 0, 'warning': 0, 'info': 0, 'byCode': {}}
+相机接口 · 直连 {'ok': 6}
+F01 Main/J1 1 VCC → Cam/CN1 1 VCC ok 功能与电压范围匹配
+F01 Main/J1 2 SDA → Cam/CN1 2 SDA ok 功能与电压范围匹配
+F01 Main/J1 3 SCL → Cam/CN1 3 SCL ok 功能与电压范围匹配
+F01 Main/J1 4 CLK → Cam/CN1 4 CLK ok 功能与电压范围匹配
+F01 Main/J1 5 RESET → Cam/CN1 5 RESET ok 功能与电压范围匹配
+F01 Main/J1 6 GND → Cam/CN1 6 GND ok 地线匹配

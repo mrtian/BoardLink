@@ -1,0 +1,7 @@
+相机接口 · 方向未知 {'unknown': 6}
+F01 Main/J1 1 VCC → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1
+F01 Main/J1 2 SDA → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1
+F01 Main/J1 3 SCL → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1
+F01 Main/J1 4 CLK → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1
+F01 Main/J1 5 RESET → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1
+F01 Main/J1 6 GND → Cam/CN1 ? ? unknown 方向信息缺失或不合法 · b1

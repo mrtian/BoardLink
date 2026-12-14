@@ -1,0 +1,12 @@
+三板系统 · B 版 {'ok': 8, 'fail': 2}
+F01 Main/J1 1 VCC → Cam/CN1 1 VCC ok 功能与电压范围匹配
+F01 Main/J1 2 SDA → Cam/CN1 2 SCL fail 信号功能不匹配
+F01 Main/J1 3 SCL → Cam/CN1 3 SDA fail 信号功能不匹配
+F01 Main/J1 4 CLK → Cam/CN1 4 CLK ok 功能与电压范围匹配
+F01 Main/J1 5 RESET → Cam/CN1 5 RESET ok 功能与电压范围匹配
+F01 Main/J1 6 GND → Cam/CN1 6 GND ok 地线匹配
+W02 Main/J2 1 AUX5 → Panel/P1 1 VIN ok 功能与电压范围匹配
+W02 Main/J2 2 TX → Panel/P1 2 RX ok 功能与电压范围匹配
+W02 Main/J2 3 RX → Panel/P1 3 TX ok 功能与电压范围匹配
+W02 Main/J2 4 RET → Panel/P1 4 RETURN ok 地线匹配
+变更路径 [('F01', 2), ('F01', 3)]

@@ -1,0 +1,545 @@
+{
+  "title": "三板系统 · B 版",
+  "rows": [
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "VCC",
+        "line": 11,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 1,
+        "role": "POWER",
+        "constraint": {
+          "function": "POWER",
+          "io": "out",
+          "v": [
+            3.2,
+            3.4
+          ]
+        }
+      },
+      "b": {
+        "net": "VCC",
+        "line": 11,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 1,
+        "role": "VDD",
+        "constraint": {
+          "function": "POWER",
+          "io": "in",
+          "v": [
+            3,
+            3.6
+          ]
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "SDA",
+        "line": 16,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 2,
+        "role": "SDA",
+        "constraint": {
+          "function": "SDA",
+          "io": "io",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "b": {
+        "net": "SCL",
+        "line": 16,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 2,
+        "role": "SCL",
+        "constraint": {
+          "function": "SCL",
+          "io": "io",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "fail",
+      "reason": "信号功能不匹配"
+    },
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "SCL",
+        "line": 21,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 3,
+        "role": "SCL",
+        "constraint": {
+          "function": "SCL",
+          "io": "io",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "b": {
+        "net": "SDA",
+        "line": 21,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 3,
+        "role": "SDA",
+        "constraint": {
+          "function": "SDA",
+          "io": "io",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "fail",
+      "reason": "信号功能不匹配"
+    },
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "CLK",
+        "line": 26,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 4,
+        "role": "CLK+",
+        "constraint": {
+          "function": "CLK",
+          "io": "out",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "b": {
+        "net": "CLK",
+        "line": 26,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 4,
+        "role": "CLK-",
+        "constraint": {
+          "function": "CLK",
+          "io": "in",
+          "v": [
+            3,
+            3.6
+          ]
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "RESET",
+        "line": 31,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 5,
+        "role": "RESET+",
+        "constraint": {
+          "function": "RESET",
+          "io": "out",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "b": {
+        "net": "RESET",
+        "line": 31,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 5,
+        "role": "RESET-",
+        "constraint": {
+          "function": "RESET",
+          "io": "in",
+          "v": [
+            3,
+            3.6
+          ]
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "F01",
+      "kind": "ffc",
+      "a": {
+        "net": "GND",
+        "line": 36,
+        "source": "Main.epcb2",
+        "port": "Main/J1",
+        "pin": 6,
+        "role": "GND",
+        "constraint": {
+          "function": "GND"
+        }
+      },
+      "b": {
+        "net": "GND",
+        "line": 36,
+        "source": "CamB.epcb2",
+        "port": "Cam/CN1",
+        "pin": 6,
+        "role": "GND",
+        "constraint": {
+          "function": "GND"
+        }
+      },
+      "target": "Cam/CN1",
+      "state": "ok",
+      "reason": "地线匹配"
+    },
+    {
+      "cable": "W02",
+      "kind": "wire",
+      "a": {
+        "net": "AUX5",
+        "line": 42,
+        "source": "Main.epcb2",
+        "port": "Main/J2",
+        "pin": 1,
+        "role": "5V",
+        "constraint": {
+          "function": "POWER",
+          "io": "out",
+          "v": [
+            4.9,
+            5.1
+          ]
+        }
+      },
+      "b": {
+        "net": "VIN",
+        "line": 11,
+        "source": "Panel.epcb2",
+        "port": "Panel/P1",
+        "pin": 1,
+        "role": "VIN",
+        "constraint": {
+          "function": "POWER",
+          "io": "in",
+          "v": [
+            4.8,
+            5.25
+          ]
+        }
+      },
+      "target": "Panel/P1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "W02",
+      "kind": "wire",
+      "a": {
+        "net": "TX",
+        "line": 47,
+        "source": "Main.epcb2",
+        "port": "Main/J2",
+        "pin": 2,
+        "role": "UP+",
+        "constraint": {
+          "function": "UP",
+          "io": "out",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "b": {
+        "net": "RX",
+        "line": 16,
+        "source": "Panel.epcb2",
+        "port": "Panel/P1",
+        "pin": 2,
+        "role": "UP-",
+        "constraint": {
+          "function": "UP",
+          "io": "in",
+          "v": [
+            3,
+            3.6
+          ]
+        }
+      },
+      "target": "Panel/P1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "W02",
+      "kind": "wire",
+      "a": {
+        "net": "RX",
+        "line": 52,
+        "source": "Main.epcb2",
+        "port": "Main/J2",
+        "pin": 3,
+        "role": "DOWN-",
+        "constraint": {
+          "function": "DOWN",
+          "io": "in",
+          "v": [
+            3,
+            3.6
+          ]
+        }
+      },
+      "b": {
+        "net": "TX",
+        "line": 21,
+        "source": "Panel.epcb2",
+        "port": "Panel/P1",
+        "pin": 3,
+        "role": "DOWN+",
+        "constraint": {
+          "function": "DOWN",
+          "io": "out",
+          "v": [
+            3.3,
+            3.3
+          ]
+        }
+      },
+      "target": "Panel/P1",
+      "state": "ok",
+      "reason": "功能与电压范围匹配"
+    },
+    {
+      "cable": "W02",
+      "kind": "wire",
+      "a": {
+        "net": "RET",
+        "line": 57,
+        "source": "Main.epcb2",
+        "port": "Main/J2",
+        "pin": 4,
+        "role": "GND",
+        "constraint": {
+          "function": "GND"
+        }
+      },
+      "b": {
+        "net": "RETURN",
+        "line": 26,
+        "source": "Panel.epcb2",
+        "port": "Panel/P1",
+        "pin": 4,
+        "role": "GND",
+        "constraint": {
+          "function": "GND"
+        }
+      },
+      "target": "Panel/P1",
+      "state": "ok",
+      "reason": "地线匹配"
+    }
+  ],
+  "counts": {
+    "ok": 8,
+    "fail": 2
+  },
+  "changes": [
+    {
+      "cable": "F01",
+      "pin": 2,
+      "before": {
+        "cable": "F01",
+        "kind": "ffc",
+        "a": {
+          "net": "SDA",
+          "line": 16,
+          "source": "Main.epcb2",
+          "port": "Main/J1",
+          "pin": 2,
+          "role": "SDA",
+          "constraint": {
+            "function": "SDA",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "b": {
+          "net": "SDA",
+          "line": 16,
+          "source": "CamA.epcb2",
+          "port": "Cam/CN1",
+          "pin": 2,
+          "role": "SDA",
+          "constraint": {
+            "function": "SDA",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "target": "Cam/CN1",
+        "state": "ok",
+        "reason": "功能与电压范围匹配"
+      },
+      "after": {
+        "cable": "F01",
+        "kind": "ffc",
+        "a": {
+          "net": "SDA",
+          "line": 16,
+          "source": "Main.epcb2",
+          "port": "Main/J1",
+          "pin": 2,
+          "role": "SDA",
+          "constraint": {
+            "function": "SDA",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "b": {
+          "net": "SCL",
+          "line": 16,
+          "source": "CamB.epcb2",
+          "port": "Cam/CN1",
+          "pin": 2,
+          "role": "SCL",
+          "constraint": {
+            "function": "SCL",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "target": "Cam/CN1",
+        "state": "fail",
+        "reason": "信号功能不匹配"
+      }
+    },
+    {
+      "cable": "F01",
+      "pin": 3,
+      "before": {
+        "cable": "F01",
+        "kind": "ffc",
+        "a": {
+          "net": "SCL",
+          "line": 21,
+          "source": "Main.epcb2",
+          "port": "Main/J1",
+          "pin": 3,
+          "role": "SCL",
+          "constraint": {
+            "function": "SCL",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "b": {
+          "net": "SCL",
+          "line": 21,
+          "source": "CamA.epcb2",
+          "port": "Cam/CN1",
+          "pin": 3,
+          "role": "SCL",
+          "constraint": {
+            "function": "SCL",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "target": "Cam/CN1",
+        "state": "ok",
+        "reason": "功能与电压范围匹配"
+      },
+      "after": {
+        "cable": "F01",
+        "kind": "ffc",
+        "a": {
+          "net": "SCL",
+          "line": 21,
+          "source": "Main.epcb2",
+          "port": "Main/J1",
+          "pin": 3,
+          "role": "SCL",
+          "constraint": {
+            "function": "SCL",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "b": {
+          "net": "SDA",
+          "line": 21,
+          "source": "CamB.epcb2",
+          "port": "Cam/CN1",
+          "pin": 3,
+          "role": "SDA",
+          "constraint": {
+            "function": "SDA",
+            "io": "io",
+            "v": [
+              3.3,
+              3.3
+            ]
+          }
+        },
+        "target": "Cam/CN1",
+        "state": "fail",
+        "reason": "信号功能不匹配"
+      }
+    }
+  ]
+}

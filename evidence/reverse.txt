@@ -1,0 +1,7 @@
+相机接口 · 反序 {'fail': 6}
+F01 Main/J1 1 VCC → Cam/CN1 6 GND fail 电源与地错接
+F01 Main/J1 2 SDA → Cam/CN1 5 RESET fail 信号功能不匹配
+F01 Main/J1 3 SCL → Cam/CN1 4 CLK fail 信号功能不匹配
+F01 Main/J1 4 CLK → Cam/CN1 3 SCL fail 信号功能不匹配
+F01 Main/J1 5 RESET → Cam/CN1 2 SDA fail 信号功能不匹配
+F01 Main/J1 6 GND → Cam/CN1 1 VCC fail 电源与地错接

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoardLink ｜ 多板系统与线束智能验证工具 · 项目演示</title>
+<style>
+body{margin:0;background:#f0f5f6;color:#123541;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{width:min(1060px,90%);margin:26px auto 70px}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header strong{font:700 21px monospace;color:#007461}a{color:#075c67;text-underline-offset:4px}h1{margin:18px 0 4px;font-size:clamp(24px,3vw,36px);line-height:1.35}
+p{margin:8px 0 16px}video{display:block;background:#112d39;width:100%;border-radius:12px;aspect-ratio:16/9;box-shadow:0 10px 32px #13344217}small{color:#456473}nav{justify-content:start}nav a{padding:8px 14px;background:#123846;color:white;border-radius:6px;text-decoration:none}nav a:hover{background:#027563}h2{font-size:20px;margin:22px 0 10px}
+</style>
+<main><header><strong>BoardLink / 01</strong><a href="https://github.com/mrtian/BoardLink">GitHub · 源码与验收表 ↗</a></header>
+<h1>多板系统与线束智能验证工具</h1>
+<p>演示相机排线反序、定位电源与地错接、比对改版并复验候选线序。<br><small>#嘉立创EDA AI生态热身赛　·　工具生态赛道　·　中文图文演示，时长 01:26</small></p>
+<video controls playsinline preload="metadata" poster="preview.png" src="BoardLink.mp4" aria-label="BoardLink 操作演示"></video>
+<p><a href="BoardLink.mp4" download>下载 MP4</a>　<small>画面来自实际 CLI 输出和本地报告的自动化交互测试，已添加步骤说明并调整展示时长。</small></p>
+<h2>在浏览器中复验</h2><nav><a href="straight.html">01　正常装配</a><a href="reverse.html">02　排线反序</a><a href="revision.html">03　子板换脚</a><a href="missing.html">04　方向缺失</a></nav>
+<p>在「子板换脚」里先点 W02，再切回 F01 选择「定制线序」。原本冲突的两条路径会变为通过。候选映射需结合实物核对。</p>
+</main></html>
