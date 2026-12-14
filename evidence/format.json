@@ -1,0 +1,45 @@
+{
+  "version": "JLCEDA Pro 4.1.128.eafc08c8",
+  "checks": {
+    "CamA.epcb2": {
+      "sha256": "abc1407f5b0ea7d5a675244b866e30cc1d51b28612671bd9b2969409e75cc8e1",
+      "records": 40,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      }
+    },
+    "CamB.epcb2": {
+      "sha256": "5ab7fc1662e5003d79282f182a7c3f01d5bb5dcb672e2538164652039610afee",
+      "records": 40,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      }
+    },
+    "Main.epcb2": {
+      "sha256": "30796c3335150e2c944395ae90b6286b3e3a4abfb052f49099357fc35089677b",
+      "records": 61,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      }
+    },
+    "Panel.epcb2": {
+      "sha256": "2766a6d71e312b40b0d871a5361b98a7ecd99b51e47187e338757cb57f7266f8",
+      "records": 30,
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      }
+    }
+  }
+}

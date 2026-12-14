@@ -1,0 +1,155 @@
+{
+  "title": "相机接口 · 方向未知",
+  "boards": {
+    "Main": {
+      "file": "Main.epcb2",
+      "roles": {
+        "VCC": "POWER",
+        "CLK": "CLK+",
+        "RESET": "RESET+",
+        "AUX5": "5V",
+        "RET": "GND",
+        "TX": "UP+",
+        "RX": "DOWN-"
+      }
+    },
+    "Cam": {
+      "file": "CamA.epcb2",
+      "roles": {
+        "VCC": "VDD",
+        "CLK": "CLK-",
+        "RESET": "RESET-"
+      }
+    }
+  },
+  "cables": [
+    {
+      "id": "F01",
+      "kind": "ffc",
+      "a": "Main/J1",
+      "b": "Cam/CN1",
+      "a1": "left",
+      "b1": null,
+      "aView": "front",
+      "bView": "front",
+      "contacts": "same"
+    }
+  ],
+  "rules": {
+    "GND": {
+      "function": "GND"
+    },
+    "POWER": {
+      "function": "POWER",
+      "io": "out",
+      "v": [
+        3.2,
+        3.4
+      ]
+    },
+    "VDD": {
+      "function": "POWER",
+      "io": "in",
+      "v": [
+        3,
+        3.6
+      ]
+    },
+    "5V": {
+      "function": "POWER",
+      "io": "out",
+      "v": [
+        4.9,
+        5.1
+      ]
+    },
+    "VIN": {
+      "function": "POWER",
+      "io": "in",
+      "v": [
+        4.8,
+        5.25
+      ]
+    },
+    "SDA": {
+      "function": "SDA",
+      "io": "io",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "SCL": {
+      "function": "SCL",
+      "io": "io",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "CLK+": {
+      "function": "CLK",
+      "io": "out",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "CLK-": {
+      "function": "CLK",
+      "io": "in",
+      "v": [
+        3,
+        3.6
+      ]
+    },
+    "RESET+": {
+      "function": "RESET",
+      "io": "out",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "RESET-": {
+      "function": "RESET",
+      "io": "in",
+      "v": [
+        3,
+        3.6
+      ]
+    },
+    "UP+": {
+      "function": "UP",
+      "io": "out",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "UP-": {
+      "function": "UP",
+      "io": "in",
+      "v": [
+        3,
+        3.6
+      ]
+    },
+    "DOWN+": {
+      "function": "DOWN",
+      "io": "out",
+      "v": [
+        3.3,
+        3.3
+      ]
+    },
+    "DOWN-": {
+      "function": "DOWN",
+      "io": "in",
+      "v": [
+        3,
+        3.6
+      ]
+    }
+  }
+}
