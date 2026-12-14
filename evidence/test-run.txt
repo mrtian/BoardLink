@@ -1,0 +1,17 @@
+test_ambiguous_designator (test_boardlink.Harness) ... ok
+test_assembly_parity (test_boardlink.Harness) ... ok
+test_eprj3_instance_and_log (test_boardlink.Harness) ... ok
+test_exit_codes (test_boardlink.Harness) ... ok
+test_missing_rules (test_boardlink.Harness) ... ok
+test_output_collision (test_boardlink.Harness) ... ok
+test_reverse_and_resolve (test_boardlink.Harness) ... ok
+test_revision_and_custom (test_boardlink.Harness) ... ok
+test_straight_manual_pin_table (test_boardlink.Harness) ... ok
+test_unknown (test_boardlink.Harness) ... ok
+test_voltage (test_boardlink.Harness) ... ok
+test_wire_open_and_collision (test_boardlink.Harness) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.173s
+
+OK
