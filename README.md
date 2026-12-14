@@ -12,3 +12,7 @@
 - 离线规则独立运行，模型解释作为可选增强。
 
 2026-12-14 正式启动。参赛者负责选题与验收，使用 Codex 协助开发和测试。
+
+## 许可
+
+Copyright © 2026 mrtian. [GNU GPL v3.0 only](LICENSE) · SPDX-License-Identifier: GPL-3.0-only
